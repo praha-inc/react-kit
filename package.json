@@ -76,7 +76,7 @@
     "@vitejs/plugin-react": "6.3.1",
     "@vitest/browser-playwright": "5.1.2",
     "oxlint": "1.98.0",
-    "oxlint-tsgolint": "7.0.2009",
+    "oxlint-tsgolint": "7.1.2000",
     "pkg-pr-new": "0.0.96",
     "playwright": "1.66.1",
     "react": "19.3.1",
